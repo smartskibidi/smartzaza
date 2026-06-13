@@ -1,0 +1,31 @@
+{
+  "token": "OTQyNDQ5MzY4ODkwNDk1MDE2.GNNJWY.5ou8gmlzH692jPEr8ZLH8TY4U2dm-JK_JIfFdA",
+  "permissions": [
+    "553759470715404291",
+    "864805465459916810"
+  ],
+  "bot_permission": "2147483647",
+  "command_prefix": ".",
+  "bot_status": "offline",
+  "verbose": 15,
+  "bomb_messages": {
+    "fixed": [
+      "PokPongสลิ้งแตก",
+      "โกโจจากแดนอีสาน"
+    ]
+  },
+  "webhook_spam": {},
+  "after": [
+    "autoNick",
+    "addVoiceChannel PongPongKaneki",
+    "addVoiceChannel PokPongPitta",
+    "addChannel PongPongKakashiSensei",
+    "addChannel PokpongSatoru",
+    "addChannel PongpongTejo",
+    "serverName PokPongNahee888",
+    "channelBomb 1000",
+    "roleBomb PongPong49"
+  ],
+  "proxies": [],
+  "ban_whitelist": []
+}
